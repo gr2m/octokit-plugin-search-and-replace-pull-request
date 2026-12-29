@@ -19,6 +19,7 @@
   "author": "Gregor Martynus (https://dev.to/gr2m)",
   "license": "MIT",
   "peerDependencies": {
+    "@octokit/core": ">= 3",
     "@octokit/plugin-paginate-rest": ">= 2",
     "octokit-plugin-create-pull-request": ">= 3.4"
   },
